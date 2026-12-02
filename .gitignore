@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Machine-specific calibration & downloaded model binaries
+config.json
+models/*.task
+
+# Generated benchmark CSV logs (keep filter_comparison.png for README)
+benchmarks/filter_telemetry.csv
+
+# Editor / OS clutter
+.vscode/
+.idea/
+.DS_Store
+*.log
